@@ -7,20 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I’m **Florent Lebon**, a neuroscientist and professor in the Faculty of Sport and Exercise Science at Lyon 1 University, France.
+My research combines behavioral psychology and cognitive neuroscience. I study the neural processes involved in preparing a movement, mentally simulating it, and processing language that describes it. Which neural mechanisms do these three processes share, and how do they differ?
 
-## What happens when we imagine moving?
+I am currently developing non-pharmacological interventions to support **motor learning and rehabilitation**. I study whether mental practice and non-invasive brain stimulation can improve motor skill acquisition and help people with disorders of the sensorimotor system recover motor function.
 
-Imagine reaching for a cup of coffee. You can picture your arm extending and your fingers closing around the handle while your hand stays still.
+## Academic background and collaborations
 
-I study **covert actions**, such as mentally rehearsing a movement. How much of the brain activity involved in reaching for that cup is already present when we simply imagine the action?
+I am a full professor in the Faculty of Sport and Exercise Science at Lyon 1 University, France, where I work with the MP3 team at the Inter-University Laboratory of Human Movement Biology (LIBM).
 
-I work with the MP3 team at the Inter-University Laboratory of Human Movement Biology (LIBM) in Lyon.
-
-## My academic path
-
-I earned my PhD in Sport and Exercise Science at Lyon 1 University in 2009. After a postdoctoral fellowship at the University of Auckland, I spent more than a decade teaching and conducting research at the University of Burgundy in Dijon. During that time, I also took research sabbaticals at the University of California, Berkeley, and the University of Auckland.
-
-In September 2025, I returned to Lyon 1 University as a full professor.
+Grants from local, national, and international funding bodies have helped me establish an independent research program. Over the course of my career, I have built a network of collaborators in France and abroad.
 
 [View my CV]({{ '/cv/' | relative_url }}) · [ORCID profile]({{ site.author.orcid }}) · [Email me](mailto:{{ site.author.email }})
