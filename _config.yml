@@ -39,6 +39,7 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-0096-9762"
+  hal              : "https://cv.hal.science/florent-lebon"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -66,7 +67,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/florent-lebon-85918143/"
+  linkedin         : "florent-lebon"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
