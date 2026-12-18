@@ -20,8 +20,8 @@ Work experience
 ======
 * Sept. 2025-Now: Full Professor
   * Lyon 1 University, Lyon, France - Sport and Exercise Science Faculty
-  * Inter-University Laboratory of Human Movement Biology - LIBM
-  * Team MP3 - Mental Processes, cerebral Plasticity and motor Performance
+  * Laboratory for Interdisciplinary Movement and health Science (LIMS)
+  * Simulation, Plasticity and Movement (SPM) research team
 
 * Sept. 2023 - Aug. 2025: Full Professor
   * University of Bourgogne, Dijon, France - Sport and Exercise Science Faculty
