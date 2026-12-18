@@ -1,0 +1,5 @@
+<ul class="fl-sources">
+  {% for study in include.studies %}
+    <li>{% if study.url and study.url != "" %}<a href="{{ study.url | escape }}" target="_blank" rel="noopener noreferrer">{{ study.citation | escape }} <span aria-hidden="true">↗</span><span class="fl-sr"> (opens in a new tab)</span></a>{% else %}{{ study.citation | escape }}{% endif %}</li>
+  {% endfor %}
+</ul>

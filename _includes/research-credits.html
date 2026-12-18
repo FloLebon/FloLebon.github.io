@@ -1,0 +1,8 @@
+<dl class="fl-credits">
+  {% if include.item.funder and include.item.funder != "" %}
+    <div><dt>Funding</dt><dd>{{ include.item.funder | escape }}</dd></div>
+  {% endif %}
+  {% if include.item.collaborators and include.item.collaborators != "" %}
+    <div><dt>Key collaborators</dt><dd>{{ include.item.collaborators | escape }}</dd></div>
+  {% endif %}
+</dl>
