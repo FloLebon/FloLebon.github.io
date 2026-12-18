@@ -46,8 +46,8 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 
 <div id="flt" markdown="0">
 <header>
-<h2>MP3 at Lyon 1 University</h2>
-<p>I am a member of <strong>Mental Processes, Cerebral Plasticity and Motor Performance (MP3)</strong>, a research team at the Inter-University Laboratory of Human Movement Biology (LIBM).</p>
+<h2>SPM at Lyon 1 University</h2>
+<p>I am a member of the <strong>Simulation, Plasticity and Movement (SPM)</strong> research team at the <strong>Laboratory for Interdisciplinary Movement and health Science (LIMS)</strong>.</p>
 <p><strong>Florent Lebon</strong> · Full Professor, Faculty of Sport and Exercise Science, Lyon 1 University</p>
 <p class="links"><a href="{{ '/research/' | relative_url }}">Research interests</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="mailto:{{ site.author.email }}">Email</a></p>
 </header>
