@@ -5,8 +5,248 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
+<style>
+#teaching {
+  line-height: 1.6;
+  --accent: #126476;
+  --line: var(--global-border-color, #d7e2e4);
+}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+html[data-theme="dark"] #teaching {
+  --accent: #8dd8e4;
+}
+
+#teaching details {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+
+#teaching summary {
+  cursor: pointer;
+  font-size: 1.15em;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+#teaching summary:hover {
+  text-decoration: underline;
+}
+
+#teaching h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+#teaching .year {
+  color: var(--accent);
+  font-size: 0.85em;
+  margin-left: 8px;
+}
+
+#teaching li {
+  margin-bottom: 12px;
+}
+
+#teaching .master {
+  border-left: 4px solid var(--accent);
+  padding-left: 20px;
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+
+#teaching .master h2 {
+  color: var(--accent);
+  margin-top: 0;
+}
+
+#teaching .label {
+  color: var(--accent);
+  font-size: 0.8em;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+#teaching a {
+  color: var(--accent);
+}
+</style>
+
+<div id="teaching">
+
+<p>
+My teaching focuses on <strong>neuroscience,
+neurophysiology and motor control</strong>,
+with applications to sports performance and motor
+rehabilitation. I teach in both French and English,
+drawing on my research and collaborations with
+sports federations.
+</p>
+
+<p>
+I primarily teach at master's level and supervise
+undergraduate and graduate internships.
+Since receiving a pedagogical innovation grant
+(RITM-BFC) in 2020, I have developed flipped
+classrooms, educational videos and self-paced
+learning activities to encourage student autonomy
+and active participation.
+</p>
+
+<hr>
+
+<details>
+<summary>Graduate teaching</summary>
+
+<h3>
+Lyon 1 University
+<span class="year">2025–present</span>
+</h3>
+
+<p>
+<strong>Master EOPS – Physical and Mental
+Preparation and Return to Sport (PPMR)</strong>
+</p>
+
+<p>
+I coordinate the first-year course
+<em>Mental Workload and Concentration</em>,
+which enrolled 80 students in 2025–2026.
+</p>
+
+<p>
+My experience with sports federations, particularly
+the French Rugby Federation, helps me connect
+scientific research with coaching practice.
+</p>
+
+<h3>
+University of Burgundy
+<span class="year">2023–2025</span>
+</h3>
+
+<p>
+<strong>Master APAS and Master EOPS</strong>
+</p>
+
+<ul>
+<li>Motor learning and performance optimization</li>
+<li>Mental training methodology</li>
+<li>Neurocognitive plasticity</li>
+<li>Scientific literature monitoring</li>
+</ul>
+
+</details>
+
+<details>
+<summary>Undergraduate teaching</summary>
+
+<h3>
+University of Burgundy
+<span class="year">2023–2025</span>
+</h3>
+
+<p>
+I coordinated several undergraduate courses,
+developed teaching materials and supported
+instructors in their implementation.
+</p>
+
+<ul>
+<li>
+<strong>Neuroscience</strong><br>
+Third year – Physical Education
+</li>
+
+<li>
+<strong>Motor Impairments</strong><br>
+Third year – Adapted Physical Activity and Health
+</li>
+
+<li>
+<strong>Mental and Intellectual Disabilities</strong><br>
+Second year – Adapted Physical Activity and Health
+</li>
+</ul>
+
+<p>
+I also developed self-paced learning activities
+for second-year statistics students to accommodate
+different academic backgrounds and learning needs.
+</p>
+
+</details>
+
+<details>
+<summary>Professional training</summary>
+
+<h3>French Rugby Federation</h3>
+
+<p>
+Mental training, performance optimization and
+training planning for rugby coaches.
+</p>
+
+<h3>Aix-Marseille University</h3>
+
+<p>
+Online teaching on mental imagery and motor
+simulation within a university diploma dedicated
+to elite athlete performance and career development.
+</p>
+
+<h3>Centre d'Expertise de la Performance
+Gilles Cometti</h3>
+
+<p>
+Member of the examination panel for the university
+diploma in physical conditioning, assessing internship
+reports and oral presentations.
+</p>
+
+</details>
+
+<div class="master">
+
+<p class="label">International Master's Programme</p>
+
+<h2>Action Neuroscience</h2>
+
+<p>
+Between 2023 and 2025, I contributed to the
+development of an international master's programme
+in <strong>Action Neuroscience</strong> at the
+University of Burgundy, in collaboration with
+the University of Jyväskylä (Finland).
+</p>
+
+<p>
+The programme focuses on motor learning and
+motor rehabilitation, combining theoretical
+approaches with advanced technologies.
+</p>
+
+<ul>
+<li>Non-invasive brain stimulation</li>
+<li>Motion analysis</li>
+<li>Human–humanoid interaction</li>
+</ul>
+
+<p>
+<strong>Expected launch — September 2027</strong>
+</p>
+
+</div>
+
+<p>
+<a href="{{ '/research/' | relative_url }}">
+Research</a>
+&nbsp; · &nbsp;
+<a href="{{ '/team/' | relative_url }}">
+Doctoral and postdoctoral supervision</a>
+&nbsp; · &nbsp;
+<a href="mailto:{{ site.author.email }}">
+Contact me</a>
+</p>
+
+</div>
