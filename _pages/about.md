@@ -13,7 +13,7 @@ I am currently developing non-pharmacological interventions to support **motor l
 
 ## Academic background and collaborations
 
-I am a full professor in the Faculty of Sport and Exercise Science at Lyon 1 University, France, where I work with the MP3 team at the Inter-University Laboratory of Human Movement Biology (LIBM).
+I am a full professor in the Faculty of Sport and Exercise Science at Lyon 1 University, France. I am a member of the [Simulation, Plasticity and Movement (SPM) research team]({{ '/team/' | relative_url }}) at the Laboratory for Interdisciplinary Movement and health Science (LIMS).
 
 Grants from local, national, and international funding bodies have helped me establish an independent research program. Over the course of my career, I have built a network of collaborators in France and abroad.
 
