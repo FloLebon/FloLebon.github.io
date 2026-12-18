@@ -58,34 +58,9 @@ Work experience
 * Jan. 2010 - June 2011: Post-doc
   * University of Auckland, Auckland, New Zealand - Department of Medicine
   * Center for Brain Research, Prof. Cathy Stinear & Prof. Winston Byblow
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
 
-Publications
+  Research and publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
+* [Research interests and key findings]({{ '/research/' | relative_url }})
+* [Publications and outreach]({{ '/publications/' | relative_url }})
