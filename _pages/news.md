@@ -4,6 +4,10 @@ title: "News"
 permalink: /news/
 author_profile: true
 ---
+## January 2027
+
+The Inter-University Laboratory of Human Movement Biology (LIBM) becomes the Laboratory for Interdisciplinary Movement and health Sciences (LIMS). 
+The MP3 is now SPM - Simulation, Plasticity and Movement, lead by Franck Di Rienzo.
 
 ## September 2025
 
