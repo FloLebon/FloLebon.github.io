@@ -1,4 +1,5 @@
 main:
+
   - title: "Home"
     url: /
 
@@ -13,6 +14,9 @@ main:
 
   - title: "Teaching"
     url: /teaching/
+
+  - title: "Academic Service"
+    url: /academic-service/
 
   - title: "CV"
     url: /cv/
