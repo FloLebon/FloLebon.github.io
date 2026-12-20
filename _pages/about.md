@@ -91,6 +91,5 @@ Through original experimental paradigms (e.g., subliminal action verbs and non-i
 
 </div>
 
-Grants from local, national, and international funding bodies have helped me establish an independent research program. Over the course of my career, I have built a network of collaborators in France and abroad.
 
 [View my CV]({{ '/cv/' | relative_url }}) · [ORCID profile]({{ site.author.orcid }}) · [Email me](mailto:{{ site.author.email }})
