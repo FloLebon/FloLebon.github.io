@@ -1,6 +1,6 @@
 ---
 layout: research
-title: "Research"
+title: "Research & Projects"
 permalink: /research/
 author_profile: true
 description: "Florent Lebon’s research on motor imagery, motor learning, neural plasticity and covert actions."
