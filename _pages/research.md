@@ -42,6 +42,6 @@ findings:
         url: "https://doi.org/10.1093/cercor/bhx350"
 ---
 
-How can we improve a movement without performing it? I study motor imagery, the deliberate mental rehearsal of movement, and its role in motor learning and rehabilitation. Mental practice can improve strength, speed and accuracy.
+How can we improve a movement without performing it? I study covert actions, cognitive processes involving the motor system, and their role in motor learning and rehabilitation. Covert actions include motor imagery, action observation, action language and movement preparation.
 
-I also investigate how other covert actions, such as preparing a movement, watching someone perform it or reading about it, engage the motor system. This work tests how embodied cognition can explain the links between action and language.
+I combine behavioral paradigms (practice, subliminal presentation) and non-invasive brain recording (MEG) and stimulation (single- and dual-coil TMS) to probe the neural markers and induce brain plasticity.
