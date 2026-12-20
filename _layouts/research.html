@@ -1,250 +1,93 @@
 ---
 layout: archive
 ---
-
 {% include research-style.html %}
-
 {% assign projects = site.pages | where: "research_type", "project" | where: "published", true | sort: "project_order" %}
-
 <div class="fl-research">
-
   {% if page.research_type == "project" %}
-
-    <!-- INDIVIDUAL RESEARCH PROJECT -->
-
     <div class="fl-lead">
-
       {% include research-media.html item=page %}
-
       <div>
-
-        <p class="fl-kicker">
-          Research project
-          {% if page.period and page.period != "" %}
-            · {{ page.period | escape }}
-          {% endif %}
-        </p>
-
+        <p class="fl-kicker">Research project{% if page.period and page.period != "" %} · {{ page.period | escape }}{% endif %}</p>
         <p>{{ page.blurb | escape }}</p>
-
         {% include research-credits.html item=page %}
-
       </div>
-
     </div>
-
-    <!-- PROJECT SUMMARY -->
-
     <section>
-
       <h2>Project summary</h2>
-
       {{ content }}
-
     </section>
-
-    <!-- RELATED PUBLICATIONS -->
-
     {% if page.papers.size > 0 %}
-
       <section>
-
         <h2>Related publications</h2>
-
         {% include research-sources.html studies=page.papers %}
-
       </section>
-
     {% endif %}
-
-    <!-- NAVIGATION BETWEEN PROJECTS -->
-
-    <nav class="fl-navigation"
-         aria-label="Research projects">
-
+    <nav class="fl-navigation" aria-label="Research projects">
       {% for project in projects %}
-
         {% if project.url == page.url %}
-
           {% unless forloop.first %}
-
             {% assign before = forloop.index0 | minus: 1 %}
             {% assign prev_item = projects[before] %}
-
-            <a class="fl-direction fl-prev"
-               rel="prev"
-               href="{{ prev_item.url | relative_url }}">
-
-              <span class="fl-kicker">
-                ← Previous project
-              </span>
-
-              <span class="fl-target">
-
-                {% include research-media.html item=prev_item small=true %}
-
-                <strong>
-                  {{ prev_item.title | escape }}
-                </strong>
-
-              </span>
-
+            <a class="fl-direction fl-prev" rel="prev" href="{{ prev_item.url | relative_url }}">
+              <span class="fl-kicker">← Previous project</span>
+              <span class="fl-target">{% include research-media.html item=prev_item small=true %}<strong>{{ prev_item.title | escape }}</strong></span>
             </a>
-
           {% endunless %}
-
           {% unless forloop.last %}
-
             {% assign after = forloop.index0 | plus: 1 %}
             {% assign next_item = projects[after] %}
-
-            <a class="fl-direction fl-next"
-               rel="next"
-               href="{{ next_item.url | relative_url }}">
-
-              <span class="fl-kicker">
-                Next project →
-              </span>
-
-              <span class="fl-target">
-
-                <strong>
-                  {{ next_item.title | escape }}
-                </strong>
-
-                {% include research-media.html item=next_item small=true %}
-
-              </span>
-
+            <a class="fl-direction fl-next" rel="next" href="{{ next_item.url | relative_url }}">
+              <span class="fl-kicker">Next project →</span>
+              <span class="fl-target"><strong>{{ next_item.title | escape }}</strong>{% include research-media.html item=next_item small=true %}</span>
             </a>
-
           {% endunless %}
-
         {% endif %}
-
       {% endfor %}
-
-      <!-- BACK TO RESEARCH -->
-
-      <a class="fl-back"
-         href="{{ '/research/' | relative_url }}#projects">
-
-        Back to Research
-
-      </a>
-
+      <a class="fl-back" href="{{ '/research/' | relative_url }}#projects">Back to Research</a>
     </nav>
-
   {% else %}
-
-    <!-- MAIN RESEARCH PAGE -->
-
     {{ content }}
-
-    <!-- KEY FINDINGS -->
-
     {% assign results = page.findings | where: "ready", true %}
-
     {% if results.size > 0 %}
-
       <section>
-
         <h2>Key findings</h2>
-
         {% for finding in results limit:3 %}
-
           <article class="fl-result">
-
-            <span class="fl-number" aria-hidden="true">
-              0{{ forloop.index }}
-            </span>
-
+            <span class="fl-number" aria-hidden="true">0{{ forloop.index }}</span>
             <div>
-
               <h3>{{ finding.title | escape }}</h3>
-
               <p>{{ finding.summary | escape }}</p>
-
               {% if finding.studies.size > 0 %}
-
                 <details>
-
-                  <summary>
-                    Supporting studies
-                    ({{ finding.studies.size }})
-                  </summary>
-
+                  <summary>Supporting studies ({{ finding.studies.size }})</summary>
                   {% include research-sources.html studies=finding.studies %}
-
                 </details>
-
               {% endif %}
-
             </div>
-
           </article>
-
         {% endfor %}
-
       </section>
-
     {% endif %}
-
-    <!-- RESEARCH PROJECTS -->
-
     {% if projects.size > 0 %}
-
       <section id="projects">
-
         <h2>Research projects</h2>
-
         {% for project in projects %}
-
           <article class="fl-card">
-
             {% include research-media.html item=project %}
-
             <div>
-
-              {% if project.period and project.period != "" %}
-
-                <p class="fl-kicker">
-                  {{ project.period | escape }}
-                </p>
-
-              {% endif %}
-
+              {% if project.period and project.period != "" %}<p class="fl-kicker">{{ project.period | escape }}</p>{% endif %}
               <h3>{{ project.title | escape }}</h3>
-
               <p>{{ project.blurb | escape }}</p>
-
               {% include research-credits.html item=project %}
-
-              <!-- OPEN PROJECT IN THE SAME TAB -->
-
-              <a class="fl-open"
-                 href="{{ project.url | relative_url }}">
-
-                View project
-
-                <span class="fl-sr">
-                  {{ project.title | escape }}
-                </span>
-
+              <a class="fl-open" href="{{ project.url | relative_url }}">
+                View project<span class="fl-sr"> {{ project.title | escape }}</span>
                 <span aria-hidden="true">→</span>
-
               </a>
-
             </div>
-
           </article>
-
         {% endfor %}
-
       </section>
-
     {% endif %}
-
   {% endif %}
-
 </div>

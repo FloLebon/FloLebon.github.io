@@ -24,11 +24,8 @@ We combine behavioral tasks, MEG and EEG recordings, and non-invasive brain stim
 ### Collaborators
 
 - **Lyon 1 University** — Florent Lebon, Franck Di Rienzo, Aymeric Guillot
-
 - **Grenoble Alpes University** — Estelle Raffin, Sylvain Harquel, Alan Chauvin
-
 - **University Bourgogne Europe** — Carol Madden-Lombardi, William Dupont, Charalambos Papaxanthis, Cyril Sirandré
-
 - **Grenoble University Hospital** — Maud Ducky
 
 [View the project on the ANR website](https://anr.fr/Project-ANR-25-CE28-5517)

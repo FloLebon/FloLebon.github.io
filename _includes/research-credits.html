@@ -1,36 +1,32 @@
 {% if include.item.question and include.item.question != "" %}
-
-  <p>
-    <em>{{ include.item.question | escape }}</em>
-  </p>
-
+  <p><em>{{ include.item.question | escape }}</em></p>
 {% endif %}
 
 <dl class="fl-credits">
-
   {% if include.item.funder and include.item.funder != "" %}
-
     <div>
       <dt>Funding</dt>
       <dd>{{ include.item.funder | escape }}</dd>
     </div>
-
   {% endif %}
 
   {% if include.item.key_collaborator and include.item.key_collaborator != "" %}
-
     <div>
       <dt>Key collaborator</dt>
       <dd>{{ include.item.key_collaborator | escape }}</dd>
     </div>
-
   {% elsif include.item.collaborators and include.item.collaborators != "" %}
-
     <div>
       <dt>Key collaborators</dt>
       <dd>{{ include.item.collaborators | escape }}</dd>
     </div>
-
   {% endif %}
-
 </dl>
+
+{% if include.item.phd_year and include.item.phd_email %}
+  <p class="fl-phd">
+    <strong>PhD position starting in {{ include.item.phd_year | escape }}</strong><br>
+    Send your CV and a letter of motivation to
+    <a href="mailto:{{ include.item.phd_email | escape }}">{{ include.item.phd_email | escape }}</a>.
+  </p>
+{% endif %}

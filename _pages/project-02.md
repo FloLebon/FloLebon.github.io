@@ -3,24 +3,31 @@ layout: research
 research_type: project
 published: true
 author_profile: true
-title: "LAMI — Motor imagery and action language"
-permalink: /research/lami/
+title: "THE LORD OF THE RATE"
+permalink: /research/the-lord-of-the-rate/
 project_order: 20
-short_name: LAMI
-tone: blue
-period: "December 2022 · 42 months"
-funder: "French National Research Agency (ANR-22-CE28-0026)"
-collaborators: "Marcela Perrone-Bertolotti (coordinator), Carol Madden-Lombardi and Quentin Marre"
-blurb: "Can imagining a movement help us understand action verbs? Can words help us learn a movement?"
-papers:
-  - citation: "Dupont et al. (2023). Imagining and reading actions: Towards similar motor representations. Heliyon."
-    url: "https://doi.org/10.1016/j.heliyon.2023.e13426"
+short_name: "THE LORD OF THE RATE"
+period: "2026–2030"
+project_image: "/images/Logo_Lord_of_the_Rate.png"
+image_alt: "The Lord of the Rate logo"
+blurb: "One rate to rule them all? Investigating the common rate controller hypothesis to extrapolate occluded properties."
+question: "When we lose sight of something, does the brain use a single mechanism or separate networks to keep track of motion, time and quantity?"
+funder: "French National Research Agency (ANR-26-CE28-2033), 452 k€"
+key_collaborator: "Robin Baures (Toulouse University)"
+phd_year: 2027
+phd_email: "florent.lebon@univ-lyon1.fr"
+papers: []
 ---
 
-When we read the verb *grasp*, do we draw on the same motor representations as when we imagine grasping a cup?
+I lead the Lyon 1 University team. Imagine a car passing behind a truck. How do you predict when it will reappear? And when you fill an opaque bottle, how do you know when to stop pouring?
 
-As a partner in LAMI, I study how language and motor imagery influence each other.
+We investigate whether a common rate controller sets the pace of these mental simulations or whether separate mechanisms track motion, elapsed time and quantity. We also identify the neural circuits involved in each estimate.
 
-We test whether mental practice improves language comprehension and whether combining action words with motor imagery helps people perform movements faster and more accurately.
+We combine behavioral tasks with magnetoencephalography using optically pumped magnetometers (OPM-MEG), repetitive transcranial magnetic stimulation (TMS) and direct cortical stimulation.
 
-[View the project on the ANR website](https://anr.fr/Project-ANR-22-CE28-0026)
+### Collaborators
+
+- **Lyon 1 University** — Florent Lebon, Franck Di Rienzo, Aymeric Guillot
+- **Toulouse University** — Robin Baures (principal investigator), Franck-Emmanuel Roux, Jean-Baptiste Durand, Sylvain Cremoux
+
+[View the project on the ANR website](https://anr.fr/Projet-ANR-26-CE28-2033)
