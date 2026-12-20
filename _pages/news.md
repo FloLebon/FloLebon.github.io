@@ -6,7 +6,7 @@ author_profile: true
 ---
 ## 19-20 May 2027
 
-I organize the Research in Imagery and Observation (RIO) conference in Lyon.
+I organize the international Research in Imagery and Observation (RIO) conference in Lyon.
 This meeting is a great opportunity for you and your students to present your latest work on imagery and observation, exchange ideas, and engage in discussions with leading experts across a wide range of scientific disciplines.
 The abstract submission is open. Follow the instructions <a href="https://sites.google.com/view/rio-group/rio-2027?authuser=0"
    target="_blank"
