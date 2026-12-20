@@ -69,9 +69,10 @@ Through original experimental paradigms (e.g., subliminal action verbs and non-i
     and health Science (LIMS).
   </p>
 
-  <img
-    src="{{ '/images/Blason_SPM_Fond_blanc_20260521.webp' | relative_url }}"
-    alt="SPM team crest">
+    <img
+    src="/images/spm.webp"
+    alt="SPM research team"
+    style="width: 100px; height: auto; object-fit: contain;">
 
 </div>
 
