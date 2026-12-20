@@ -55,10 +55,65 @@ html[data-theme="dark"] #cv{--ink:#8dd8e4}
 
 <div id="cv" markdown="0">
 <h1 class="paper">Florent Lebon · Curriculum vitae</h1>
+<style>
+#cv nav a {
+  display:flex;
+  align-items:center;
+  gap:.65em;
+  min-width:0;
+  padding:.8em;
+}
+#cv nav .badge {
+  display:grid;
+  place-items:center;
+  flex:0 0 48px;
+  height:48px;
+  background:white;
+  color:#126476;
+  border-radius:50%;
+  box-shadow:0 1px 5px #123b4926;
+  font-size:14px;
+}
+#cv nav .badge img, #cv nav .badge svg {
+  display:block;
+  width:36px;
+  height:36px;
+  margin:0;
+  object-fit:contain;
+  border-radius:0;
+  box-shadow:none;
+}
+#cv nav .badge img.spm {height:43px}
+@media(min-width:651px) and (max-width:1100px){
+  #cv nav a {flex-direction:column;text-align:center}
+}
+</style>
+
 <nav aria-label="Career highlights">
-<a href="#positions">Full Professor<small>Lyon 1 University · Since 2025</small></a>
-<a href="#honors">IUF Junior Member<small>2022–2027</small></a>
-<a href="#mobility">International experience<small>Berkeley · Auckland · Greifswald</small></a>
+<a href="#positions">
+  <span class="badge" aria-hidden="true">
+    <img class="spm" src="{{ '/images/spm.webp' | relative_url }}" alt=""
+      onerror="if(this.src.endsWith('/spm.webp')){this.src=this.src.replace('spm.webp','Blason_SPM_Fond_blanc_20260521.webp')}else{this.parentNode.textContent='SPM'}">
+  </span>
+  <span>Full Professor<small>Lyon 1 University · Since 2025</small></span>
+</a>
+<a href="#honors">
+  <span class="badge" aria-hidden="true">
+    <img src="{{ '/images/iuf.png' | relative_url }}" alt=""
+      onerror="this.parentNode.textContent='IUF'">
+  </span>
+  <span>IUF Junior Member<small>2022–2027</small></span>
+</a>
+<a href="#mobility">
+  <span class="badge" aria-hidden="true">
+    <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" focusable="false">
+      <circle cx="20" cy="20" r="17"/>
+      <ellipse cx="20" cy="20" rx="8" ry="17"/>
+      <path d="M3 20H37 M6 10Q20 16 34 10 M6 30Q20 24 34 30"/>
+    </svg>
+  </span>
+  <span>International experience<small>Berkeley · Auckland · Greifswald</small></span>
+</a>
 </nav>
 
 <h2 id="positions">Academic positions</h2>
@@ -124,16 +179,11 @@ html[data-theme="dark"] #cv{--ink:#8dd8e4}
 <ul>
 <li><b>2022–2027</b><strong>Junior Member · <a href="https://www.iufrance.fr/les-membres-de-liuf/membre/2393-florent-lebon.html">Institut universitaire de France (IUF)</a></strong><small>Fundamental Research Chair · Cognitive Neuroscience</small></li>
 <li><b>2017–2021 &amp; 2021–2025</b>Doctoral Supervision and Research Award (PEDR)<small>National Council of Universities (CNU) · Section 74, Sport Sciences</small></li>
-</ul>
-<details>
-<summary>Doctoral, postdoctoral and merit fellowships (4)</summary>
-<ul>
 <li><b>2010–2011</b>Fyssen Foundation postdoctoral fellowship · €32,500 · 18 months</li>
 <li><b>2007–2009</b>Doctoral teaching fellowship · Centre for Academic Teaching, University of Lyon</li>
 <li><b>2006–2009</b>Doctoral fellowship · French Ministry of Research</li>
 <li><b>2005–2006</b>Master’s merit fellowship · University of Lyon · €1,500</li>
 </ul>
-</details>
 
 <h2 id="funding">Grants and funding</h2>
 <p>Amounts refer to the grants awarded to each project or program. <a href="{{ '/research/' | relative_url }}#projects">Explore research projects →</a></p>
