@@ -24,7 +24,7 @@ The abstract submission is open. Follow the instructions <a href="https://sites.
 ## January 2027
 
 The Inter-University Laboratory of Human Movement Biology (LIBM) becomes the Laboratory for Interdisciplinary Movement and health Sciences (LIMS). 
-The MP3 is now SPM - Simulation, Plasticity and Movement, lead by Franck Di Rienzo.
+The team MP3 is now team SPM - Simulation, Plasticity and Movement, lead by Franck Di Rienzo.
 
 ## September 2025
 
