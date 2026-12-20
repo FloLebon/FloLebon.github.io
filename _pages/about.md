@@ -1,15 +1,15 @@
 ---
 permalink: /
-title: "The neuroscience of movement"
+title: "The neuroscience of covert actions"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-My research combines behavioral psychology and cognitive neuroscience. I study the neural processes involved in preparing a movement, mentally simulating it, and processing language that describes it. Which neural mechanisms do these three processes share, and how do they differ?
+My research projects encompass cognitive neuroscience and behavioral psychology. I study the neural processes involved in covert actions, the cognitive processes underlying motor behaviour, including motor imagery, action observation, motor preparation, and language. Which neural mechanisms do these three processes share, and how do they differ?
 
-I am currently developing non-pharmacological interventions to support **motor learning and rehabilitation**. I study whether mental practice and non-invasive brain stimulation can improve motor skill acquisition and help people with disorders of the sensorimotor system recover motor function.
+Through original experimental paradigms (e.g., subliminal action verbs and non-invasive brain stimulation) and the study of specific populations (e.g., individuals with aphantasia), I am currently developing non-pharmacological interventions to support **motor learning and rehabilitation**. I study whether mental practice and non-invasive brain stimulation can improve motor skill acquisition and help people with disorders of the sensorimotor system recover motor function.
 
 ## Academic background and collaborations
 
