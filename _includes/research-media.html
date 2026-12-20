@@ -1,18 +1,75 @@
 {% assign visual = include.item.project_image %}
+
 {% if include.small and include.item.project_icon and include.item.project_icon != "" %}
   {% assign visual = include.item.project_icon %}
 {% endif %}
-{% if visual and visual != "" %}
-  <img class="fl-art" src="{{ visual | relative_url | escape }}" alt="{% unless include.small %}{{ include.item.image_alt | escape }}{% endunless %}" loading="lazy">
-{% else %}
-  <span class="fl-art fl-mark" data-tone="{{ include.item.tone | escape }}" aria-hidden="true">
-    <svg viewBox="0 0 320 210" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" focusable="false">
-      <g fill="none" stroke="currentColor" stroke-width="1.6">
-        {% for i in (1..16) %}
-          <ellipse cx="198" cy="104" rx="136" ry="51" transform="rotate({{ i | times: 7 }} 198 104)"/>
-        {% endfor %}
-      </g>
+
+{% if include.item.short_name == "COVACT" %}
+
+  {% if include.small %}
+
+    <svg class="fl-art"
+         viewBox="533 173 470 470"
+         style="overflow:hidden"
+         aria-hidden="true"
+         focusable="false">
+
+  {% else %}
+
+    <svg class="fl-art"
+         viewBox="295 175 950 625"
+         style="overflow:hidden;max-width:22.8rem;margin:0 auto"
+         role="img"
+         aria-label="COVACT logo">
+
+  {% endif %}
+
+    <image
+      href="{{ '/images/Logo_COVACT.webp' | relative_url }}"
+      width="1536"
+      height="1024"/>
+
     </svg>
+
+{% elsif visual and visual != "" %}
+
+  <img class="fl-art"
+       src="{{ visual | relative_url | escape }}"
+       alt="{% unless include.small %}{{ include.item.image_alt | escape }}{% endunless %}"
+       loading="lazy">
+
+{% else %}
+
+  <span class="fl-art fl-mark"
+        data-tone="{{ include.item.tone | escape }}"
+        aria-hidden="true">
+
+    <svg viewBox="0 0 320 210"
+         preserveAspectRatio="xMidYMid slice"
+         width="100%"
+         height="100%"
+         focusable="false">
+
+      <g fill="none"
+         stroke="currentColor"
+         stroke-width="1.6">
+
+        {% for i in (1..16) %}
+
+          <ellipse cx="198"
+                   cy="104"
+                   rx="136"
+                   ry="51"
+                   transform="rotate({{ i | times: 7 }} 198 104)"/>
+
+        {% endfor %}
+
+      </g>
+
+    </svg>
+
     <b>{{ include.item.short_name | default: include.item.project_order | escape }}</b>
+
   </span>
+
 {% endif %}
