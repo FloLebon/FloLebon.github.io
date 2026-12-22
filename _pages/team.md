@@ -525,7 +525,7 @@ programme at Université Bourgogne Europe.</dd>
 <span>
 <strong>Elodie Traverse</strong>
 <small>
-Mental practice, spinal changes and muscle force
+Mental practice, spinal changes, muscle force
 </small>
 </span>
 </summary>
@@ -594,9 +594,7 @@ underlie this plasticity.
 
 <dt>After the PhD</dt>
 <dd>Célia worked on projects supported by INSERM,
-ANR PIA and CARSAT. She later became a
-<span lang="fr">maîtresse de conférences</span>
-at the UFR STAPS in Besançon.</dd>
+ANR PIA and CARSAT. She is currently an assistant lecturer at University of Besançon.</dd>
 
 </dl>
 
