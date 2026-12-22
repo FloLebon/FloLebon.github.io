@@ -379,12 +379,11 @@ to study these processes.
 
 <dl>
 <dt>Supervision</dt>
-<dd>Florent Lebon and Mathieu Gueugnon,
-clinical research coordinator at the Plateforme
-d’Investigation Technologique, Dijon University Hospital.</dd>
+<dd>Florent Lebon and Mathieu Gueugnon (Plateforme
+d’Investigation Technologique, Dijon University Hospital).</dd>
 
 <dt>Funding</dt>
-<dd>Three-year MESR doctoral fellowship awarded through the Science-Santé Doctoral School at the University of Burgundy.</dd>
+<dd>MESR doctoral fellowship (University of Burgundy).</dd>
 </dl>
 
 </div>
@@ -401,7 +400,7 @@ d’Investigation Technologique, Dijon University Hospital.</dd>
 <span>
 <strong>Dr Anastasia Demina</strong>
 <small>
-Brain stimulation and mindfulness in addiction research
+Brain stimulation, mindfulness, addiction
 </small>
 </span>
 </summary>
@@ -418,8 +417,10 @@ She defended her PhD thesis in 2026.
 
 <dl>
 <dt>Supervision</dt>
-<dd>Florent Lebon and Prof. Benoit Trojak,
-Dijon University Hospital.</dd>
+<dd>Florent Lebon and Benoit Trojak (Dijon University Hospital).</dd>
+
+<dt>Funding</dt>
+<dd>Dijon University Hospital.</dd>
 </dl>
 
 </div>
@@ -453,18 +454,17 @@ to imagining it.
 <dl>
 
 <dt>Supervision</dt>
-<dd>Florent Lebon and Carol Madden-Lombardi,
-CNRS research scientist.</dd>
+<dd>Florent Lebon and Carol Madden-Lombardi
+(CNRS, CAPS laboratory, University Bourgogne Europe).</dd>
 
 <dt>Funding</dt>
-<dd>Three-year MESR doctoral fellowship awarded through
-the Science-Santé Doctoral School at the University
-of Burgundy, plus a two-year teaching fellowship.</dd>
+<dd>MESR doctoral fellowship (University of Burgundy).</dd>
 
 <dt>After the PhD</dt>
 <dd>William took up a postdoctoral position at the
 Laboratoire de Psychologie et NeuroCognition (LPNC),
-Université Grenoble Alpes.</dd>
+Université Grenoble Alpes.
+He is currently an assistant professor at University Bourgogne Europe.</dd>
 
 </dl>
 
@@ -482,7 +482,7 @@ Université Grenoble Alpes.</dd>
 <span>
 <strong>Dylan Rannaud Monany</strong>
 <small>
-Sensory feedback after mental practice
+Sensory feedback, cerebellar brain inhibition, motor imagery
 </small>
 </span>
 </summary>
@@ -494,18 +494,16 @@ Dylan investigated how sensory feedback after mental
 practice helps the motor system update its internal
 models. His aim was to identify when feedback can
 make mental rehearsal more effective for motor learning.
+By means of dual-coil TMS, he also studies the changes in Cerebellar Brain Inhibition during motor imagery and after mental practice
 </p>
 
 <dl>
 
 <dt>Supervision</dt>
-<dd>Florent Lebon and Prof. Charalambos Papaxanthis.</dd>
+<dd>Florent Lebon and Charalambos Papaxanthis (CAPS laboratory, University of Burgundy).</dd>
 
 <dt>Funding</dt>
-<dd>Three years of support from a French–German ANR
-grant awarded to Florent Lebon in partnership with
-Prof. Martin Lotze at the University of Greifswald,
-Germany.</dd>
+<dd>French–German bilateral collaboration - French Research Agency (ANR).</dd>
 
 <dt>After the PhD</dt>
 <dd>Dylan went on to manage an Erasmus Mundus master’s
@@ -527,7 +525,7 @@ programme at Université Bourgogne Europe.</dd>
 <span>
 <strong>Elodie Traverse</strong>
 <small>
-Mental practice, proprioception and muscle force
+Mental practice, spinal changes and muscle force
 </small>
 </span>
 </summary>
@@ -545,11 +543,10 @@ muscle force.
 <dl>
 
 <dt>Supervision</dt>
-<dd>Florent Lebon and Prof. Alain Martin.</dd>
+<dd>Florent Lebon and Alain Martin (CAPS laboratory, University of Burgundy).</dd>
 
 <dt>Funding</dt>
-<dd>Three-year INSERM doctoral fellowship and
-a teaching fellowship.</dd>
+<dd>INSERM - French Institute in Health and Medical Research. </dd>
 
 <dt>After the PhD</dt>
 <dd>Elodie held a postdoctoral position with
@@ -590,12 +587,10 @@ underlie this plasticity.
 <dl>
 
 <dt>Supervision</dt>
-<dd>Florent Lebon and Prof. Charalambos Papaxanthis.</dd>
+<dd>Florent Lebon and Charalambos Papaxanthis (CAPS laboratory, University of Burgundy).</dd>
 
 <dt>Funding</dt>
-<dd>Three-year MESR doctoral fellowship awarded through
-the Science-Santé Doctoral School at the University
-of Burgundy, plus a two-year teaching fellowship.</dd>
+<dd>MESR doctoral fellowship (University of Burgundy).</dd>
 
 <dt>After the PhD</dt>
 <dd>Célia worked on projects supported by INSERM,
