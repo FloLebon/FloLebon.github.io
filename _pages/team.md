@@ -301,7 +301,8 @@ Faculty of Sport and Exercise Science, Lyon 1 University
 <p>
 Anne-Laure studies how the ability to imagine movement
 relates to body awareness and proprioception, our sense
-of body position and movement. She also tests whether
+of body position and movement. She will compare typical imagers and individuals with 
+  visual and/or kinesthetic aphantasia. She will also test whether
 six weeks of training that combines motor imagery with
 attention to bodily sensations can improve balance,
 attention and executive function in older adults.
@@ -314,7 +315,7 @@ attention and executive function in older adults.
 Aix-Marseille Université).</dd>
 
 <dt>Funding</dt>
-<dd>Private funding from ISRP.</dd>
+<dd>Private funding from ISRP - psychomotor therapy school.</dd>
 </dl>
 
 </div>
@@ -330,15 +331,19 @@ Aix-Marseille Université).</dd>
 <span class="date">2026–present</span>
 <span>
 <strong>Hugo Rougon</strong>
-<small>PhD candidate</small>
+<small>Covert actions, vibration, motor deficit, ACL reconstruction</small>
 </span>
 </summary>
 
 <div class="bio">
+<p>
+Hugo studies how motor deficits following ACL reconstruction change our ability to imagine, observe and prepare an action.
+By means of TMS, peripheral stimulation and vibration, he will also test the inhibitory mechanisms at the central and peripheral level.
 
+</p>
 <dl>
 <dt>Supervision</dt>
-<dd>Florent Lebon and Franck Di Rienzo.</dd>
+<dd>Florent Lebon and Franck Di Rienzo (SPM team, LIMS lab, Lyon 1 University).</dd>
 
 <dt>Funding</dt>
 <dd>Lyon 1 University and the Institut universitaire
@@ -355,12 +360,11 @@ de France (IUF).</dd>
 <details id="legrand">
 
 <summary>
-<span class="date">Started 2024</span>
+<span class="date">2024-present</span>
 <span>
 <strong>Mathilde Legrand</strong>
 <small>
-Motor inhibition during covert actions and rehabilitation
-for chronic low back pain
+Motor inhibition, covert actions, chronic low back pain
 </small>
 </span>
 </summary>
@@ -368,12 +372,9 @@ for chronic low back pain
 <div class="bio">
 
 <p>
-How does the nervous system inhibit movement during
-covert actions? This project examines how mental
-practice changes the neural circuits involved in
-inhibition and whether these changes can help explain
-its benefits in rehabilitation for people with
-chronic low back pain.
+How are inhibitory processes shared between covert actions, especially motor imagery and movement preparation.
+Mathilde uses behavioral intervention and non-invasive brain stimulation in healthy individuals and patients with chronic low back pain
+to study these processes.
 </p>
 
 <dl>
@@ -381,6 +382,9 @@ chronic low back pain.
 <dd>Florent Lebon and Mathieu Gueugnon,
 clinical research coordinator at the Plateforme
 d’Investigation Technologique, Dijon University Hospital.</dd>
+
+<dt>Funding</dt>
+<dd>Three-year MESR doctoral fellowship awarded through the Science-Santé Doctoral School at the University of Burgundy.</dd>
 </dl>
 
 </div>
