@@ -195,8 +195,8 @@ html[data-theme="dark"] #cv{--ink:#8dd8e4}
 <li><b>2026–2029 · PI</b>COVACT · Exploring the neural and functional fingerprints of covert actions through the lens of phantasia<small>ANR · Collaborative project · €403,000</small></li>
 <li><b>2026–2028 · PI</b>Reveal the potential of your brain<small>Auvergne-Rhône-Alpes Regional Council · European Seed Funding · €18,000</small></li>
 <li><b>2025–2026 · PI</b>AQUEST · Co-construction of an aphantasia-specific questionnaire<small>French National Institute of Health and Medical Research (INSERM) · Citizen science · €15,000</small></li>
-<li><b>2024–2026 · PI</b>Neural modulation resulting from an innovative form of non-invasive brain stimulation<small>France-Berkeley Fund · US$12,000</small></li>
-<li><b>2018–2021 · PI</b>Understand and optimize mental strategies in motor training<small>ANR · Franco-German collaboration · €276,000 · 3 years · 11% success rate</small></li>
+<li><b>2024–2026 · co-PI</b>Neural modulation resulting from an innovative form of non-invasive brain stimulation<small>France-Berkeley Fund · US$12,000</small></li>
+<li><b>2018–2021 · co-PI</b>Understand and optimize mental strategies in motor training<small>ANR · Franco-German collaboration · €276,000 · 3 years · 11% success rate</small></li>
 <li><b>2017–2021 · PI</b>Neural plasticity and mental actions<small>Bourgogne-Franche-Comté Regional Council and University Junior Fellowship · €152,700 · 3.5 years</small></li>
 <li><b>2013–2015 · PI</b>Cerveau, Cognition, Action<small>Bourgogne Regional Council and European funds · €82,400</small></li>
 </ul>
