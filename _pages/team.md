@@ -314,7 +314,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 </label>
 <ul id="flt-list-world" aria-labelledby="flt-label-world">
 <li>
-  <strong>University of Auckland<small>Movement Neuroscience Lab (MNL) · New Zealand</small></strong>
+  <strong>University of Auckland<small>New Zealand</small></strong>
   <span>Winston Byblow, Cathy Stinear</span>
 </li>
 <li>
