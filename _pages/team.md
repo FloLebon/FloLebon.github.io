@@ -231,8 +231,8 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 }
 #flt .network input:checked+label+ul{display:block}
 #flt .network li{
-  display:grid;grid-template-columns:34% 1fr;
-  align-items:center;gap:1em;padding:.85em .45em;margin:0;
+  display:grid;grid-template-columns:min(22%, 12em) minmax(0, 1fr);
+  align-items:center;gap:.65em;padding:.85em .45em;margin:0;
   font-size:.94em;line-height:1.5
 }
 #flt .network li+li{border-top:1px solid var(--line)}
@@ -270,19 +270,19 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 </label>
 <ul id="flt-list-national" aria-labelledby="flt-label-national">
 <li>
-  <strong>LIMS lab<small>Lyon</small></strong>
+  <strong>SPM<small>Lyon</small></strong>
   <span>Franck Di Rienzo, Aymeric Guillot</span>
 </li>
 <li>
-  <strong>CRNL lab<small>Lyon</small></strong>
+  <strong>CRNL<small>Lyon</small></strong>
   <span>Yves Rossetti, Sébastien Mateo, Cécilia Neige</span>
 </li>
 <li>
-  <strong>LPNC lab<small>Grenoble</small></strong>
+  <strong>LPNC<small>Grenoble</small></strong>
   <span>Marcela Perrone-Bertolotti, Richard Palluel-Germain</span>
 </li>
 <li>
-  <strong>CAPS lab<small>Dijon</small></strong>
+  <strong>CAPS<small>Dijon</small></strong>
   <span>Carol Madden-Lombardi, William Dupont, Charalambos Papaxanthis</span>
 </li>
 <li>
