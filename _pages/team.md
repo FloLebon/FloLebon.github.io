@@ -191,38 +191,84 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 <summary>Research collaborations</summary>
 
 <style>
-#flt .network{padding:0 .3em .8em}
-#flt .network h3{
-  display:flex;align-items:center;gap:.8em;
-  margin:1.6em 0 .25em;padding:0;border:0;
-  color:var(--accent);font-size:1.05em;line-height:1.35
+#flt .network{
+  --fr:#106473;--eu:#3e5492;--world:#87492c;
+  position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.65em;padding:.2em .25em 1.15em
 }
-#flt .network h3:first-child{margin-top:.45em}
-#flt .network h3::after{
-  content:"";height:1px;flex:1;background:var(--line)
+#flt .network input{
+  position:absolute;clip-path:inset(50%);width:1px;height:1px;
+  margin:0;padding:0;white-space:nowrap;overflow:hidden
 }
-#flt .network ul{padding:0;margin:0;list-style:none}
+#flt .network label{
+  display:flex;align-items:center;gap:.7em;position:relative;
+  margin:0;padding:1em .82em;border-radius:8px;
+  background:var(--pale);color:var(--tone);font-size:.96em;
+  line-height:1.28;cursor:pointer;border:1px solid transparent;
+  border-top:3px solid var(--tone)
+}
+#flt .network .national{--tone:var(--fr);--pale:#eaf5f5}
+#flt .network .europe{--tone:var(--eu);--pale:#edf1fb}
+#flt .network .world{--tone:var(--world);--pale:#faf0e8}
+#flt .network label:hover{border-color:var(--tone)}
+#flt .network input:focus-visible+label{outline:3px solid var(--accent);outline-offset:3px}
+#flt .network input:checked+label{background:var(--tone);color:white}
+#flt .network input:checked+label::after{
+  content:"";position:absolute;bottom:-.4em;left:calc(50% - .4em);
+  width:.8em;height:.8em;background:var(--tone);transform:rotate(45deg)
+}
+#flt .network svg{
+  width:2.6em;height:2.6em;flex:none;padding:.51em;
+  background:white;color:var(--tone);border-radius:50%;
+  fill:none;stroke:currentColor;stroke-width:1.65;
+  stroke-linecap:round;stroke-linejoin:round
+}
+#flt .network label b{display:block;font-weight:700}
+#flt .network label small{display:block;font-size:.81em;margin-top:.32em;line-height:1.4;color:inherit}
+#flt .network ul{
+  grid-column:1/-1;order:1;display:none;list-style:none;
+  padding:.55em .3em 0;margin:0
+}
+#flt .network input:checked+label+ul{display:block}
 #flt .network li{
   display:grid;grid-template-columns:34% 1fr;
-  align-items:center;gap:1em;padding:.8em 0;
-  margin:0;font-size:.93em;line-height:1.5
+  align-items:center;gap:1em;padding:.85em .45em;margin:0;
+  font-size:.94em;line-height:1.5
 }
 #flt .network li+li{border-top:1px solid var(--line)}
-#flt .network li small{
-  display:block;color:var(--accent);
-  font-size:.86em;font-weight:500
+#flt .network li small{display:block;color:var(--accent);font-size:.87em;font-weight:500}
+@media(min-width:651px) and (max-width:1180px){
+  #flt .network label{flex-direction:column;text-align:center;padding:.85em .4em}
 }
 @media(max-width:650px){
-  #flt .network li{grid-template-columns:1fr;gap:.2em}
+  #flt .network{grid-template-columns:1fr;gap:.5em}
+  #flt .network label{padding:.68em .85em;border:1px solid transparent;border-left:4px solid var(--tone);gap:.9em}
+  #flt .network label small{margin-top:.12em}
+  #flt .network input:checked+label::after{
+    position:static;transform:rotate(45deg);margin:0 .4em .25em auto;
+    border:solid currentColor;border-width:0 2px 2px 0;width:.55em;height:.55em
+  }
+  #flt .network li{grid-template-columns:1fr;gap:.15em;padding:.72em .1em}
   #flt .network li small{display:inline}
   #flt .network li small::before{content:" · "}
-  #flt .network h3{gap:.4em;font-size:1em}
+  #flt .network ul{padding-top:0}
+}
+@media print{
+  #flt .network{display:block}
+  #flt .network ul{display:block}
+  #flt .network label{background:white!important;color:black!important;break-after:avoid}
+  #flt .network label::after{display:none}
+  #flt .network li{break-inside:avoid}
 }
 </style>
 
-<div class="network">
-<h3>National</h3>
-<ul>
+<div class="network" role="radiogroup" aria-label="Collaboration regions">
+<input type="radio" name="flt-region" id="flt-national" aria-controls="flt-list-national" checked>
+<label for="flt-national" id="flt-label-national" class="national">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+  <span><b>National</b><small>France</small></span>
+</label>
+<ul id="flt-list-national" aria-labelledby="flt-label-national">
 <li>
   <strong>SPM<small>Lyon</small></strong>
   <span>Franck Di Rienzo, Aymeric Guillot</span>
@@ -245,8 +291,12 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 </li>
 </ul>
 
-<h3>Europe</h3>
-<ul>
+<input type="radio" name="flt-region" id="flt-europe" aria-controls="flt-list-europe">
+<label for="flt-europe" id="flt-label-europe" class="europe">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17M15 5v17"/></svg>
+  <span><b>Europe</b><small>Switzerland · Germany</small></span>
+</label>
+<ul id="flt-list-europe" aria-labelledby="flt-label-europe">
 <li>
   <strong>University of Fribourg<small>Switzerland</small></strong>
   <span>Wolfgang Taube</span>
@@ -257,8 +307,12 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 </li>
 </ul>
 
-<h3>Rest of the world</h3>
-<ul>
+<input type="radio" name="flt-region" id="flt-world" aria-controls="flt-list-world">
+<label for="flt-world" id="flt-label-world" class="world">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20M4.6 5.5Q12 10 19.4 5.5M4.6 18.5Q12 14 19.4 18.5"/></svg>
+  <span><b>Rest of the world</b><small>New Zealand · USA</small></span>
+</label>
+<ul id="flt-list-world" aria-labelledby="flt-label-world">
 <li>
   <strong>University of Auckland<small>Movement Neuroscience Lab (MNL) · New Zealand</small></strong>
   <span>Winston Byblow, Cathy Stinear</span>
@@ -276,6 +330,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
   <span>Matthew Scott</span>
 </li>
 </ul>
+
 </div>
 </details>
 </section>
