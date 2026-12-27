@@ -156,9 +156,13 @@ Through original experimental paradigms (e.g., subliminal presentation of action
 </div>
 
 
-<!-- FUNDING AND COLLABORATIONS -->
+<!-- ABOUT ME -->
 
-Grants from local, national, and international funding bodies have enabled me to establish an independent research program. Building on my academic background and international experience, I have developed a network of national and international collaborators.
+Movement and sport have always been an integral part of my life. I competed in the decathlon at the national level and coached young athletes. Today, I combine my passion for travel and physical activity by exploring new countries and discovering their hidden gems through running and mountain biking.
+
+My latest adventure took me mountain biking through the Belgian Ardennes. What a treasure!
+
+I also put my research into practice by using motor imagery in my own training and as a consultant working with athletes and sports teams to enhance performance and support motor recovery.
 
 
 <!-- CONTACT AND ACADEMIC PROFILES -->
