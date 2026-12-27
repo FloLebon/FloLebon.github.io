@@ -270,19 +270,19 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 </label>
 <ul id="flt-list-national" aria-labelledby="flt-label-national">
 <li>
-  <strong>SPM<small>Lyon</small></strong>
+  <strong>LIMS lab<small>Lyon</small></strong>
   <span>Franck Di Rienzo, Aymeric Guillot</span>
 </li>
 <li>
-  <strong>CRNL<small>Lyon</small></strong>
+  <strong>CRNL lab<small>Lyon</small></strong>
   <span>Yves Rossetti, Sébastien Mateo, Cécilia Neige</span>
 </li>
 <li>
-  <strong>LPNC<small>Grenoble</small></strong>
+  <strong>LPNC lab<small>Grenoble</small></strong>
   <span>Marcela Perrone-Bertolotti, Richard Palluel-Germain</span>
 </li>
 <li>
-  <strong>CAPS<small>Dijon</small></strong>
+  <strong>CAPS lab<small>Dijon</small></strong>
   <span>Carol Madden-Lombardi, William Dupont, Charalambos Papaxanthis</span>
 </li>
 <li>
