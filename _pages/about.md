@@ -158,10 +158,7 @@ Through original experimental paradigms (e.g., subliminal presentation of action
 
 <!-- ABOUT ME -->
 
-Movement and sport have always been an integral part of my life. I competed in the decathlon at the national level and coached young athletes. Today, I combine my passion for travel and physical activity by exploring new countries and discovering their hidden gems through running and mountain biking.
-
-My latest adventure took me mountain biking through the Belgian Ardennes. What a treasure!
-
+Movement and sport have always been an integral part of my life. I competed in the decathlon at the national level and coached young athletes. Today, I combine my passion for travel and physical activity by exploring new countries and discovering their hidden gems through running and mountain biking. My latest adventure took me mountain biking through the Belgian Ardennes. What a treasure!
 I also put my research into practice by using motor imagery in my own training and as a consultant working with athletes and sports teams to enhance performance and support motor recovery.
 
 
