@@ -102,7 +102,7 @@ My research encompasses cognitive neuroscience and behavioral psychology. I stud
 Through original experimental paradigms (e.g., subliminal presentation of action verbs and non-invasive brain stimulation) and the study of specific populations (e.g., individuals with aphantasia), I am currently developing non-pharmacological interventions to support **motor learning and rehabilitation**. I investigate whether mental practice and non-invasive brain stimulation can enhance motor skill acquisition and promote functional recovery in individuals with sensorimotor disorders.
 
 
-## Academic background and collaborations
+## A little about me
 
 
 <!-- LYON 1 UNIVERSITY - SPM -->
@@ -159,6 +159,7 @@ Through original experimental paradigms (e.g., subliminal presentation of action
 <!-- ABOUT ME -->
 
 Movement and sport have always been an integral part of my life. I competed in the decathlon at the national level and coached young athletes. Today, I combine my passion for travel and physical activity by exploring new countries and discovering their hidden gems through running and mountain biking. My latest adventure took me mountain biking through the Belgian Ardennes. What a treasure!
+
 I also put my research into practice by using motor imagery in my own training and as a consultant working with athletes and sports teams to enhance performance and support motor recovery.
 
 
