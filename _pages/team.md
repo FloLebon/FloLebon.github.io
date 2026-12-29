@@ -149,7 +149,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 <div class="bio">
 <p>Mael investigates which neural mechanisms motor imagery, action observation, movement preparation and action language have in common. He compares people with and without aphantasia using behavioral tasks, magnetoencephalography (MEG) and transcranial magnetic stimulation (TMS).</p>
 <dl>
-<dt>Supervision</dt><dd>Florent Lebon and Franck Di Rienzo.</dd>
+<dt>Supervision</dt><dd>Florent Lebon and Franck Di Rienzo</dd>
 <dt>Funding</dt><dd>French National Research Agency (ANR) · COVACT project.</dd>
 </dl>
 </div>
@@ -159,7 +159,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 <div class="bio">
 <p>This project uses training experiments to study how imagining a movement and processing language about actions influence one another.</p>
 <dl>
-<dt>Supervision</dt><dd>Florent Lebon and Carol Madden-Lombardi, each contributing 50%.</dd>
+<dt>Supervision</dt><dd>Florent Lebon and Carol Madden-Lombardi</dd>
 <dt>Funding</dt><dd>Two years of support from the ANR LAMI project, in which Florent Lebon is a research partner.</dd>
 </dl>
 </div>
@@ -169,7 +169,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 <div class="bio">
 <p>Célia investigated how motor performance varies when people focus on their individual identity or their membership in a social group.</p>
 <dl>
-<dt>Supervision</dt><dd>Florent Lebon (sole supervisor).</dd>
+<dt>Supervision</dt><dd>Florent Lebon</dd>
 <dt>Funding</dt><dd>Two years of support from TEAM-sports, a project in the French <span lang="fr">Programme d’investissements d’avenir</span> under the <span lang="fr">« Sports de très haute performance »</span> research programme for the Paris 2024 Olympic and Paralympic Games. Florent Lebon was a project partner.</dd>
 </dl>
 </div>
@@ -179,7 +179,7 @@ html[data-theme="dark"] #flt{--accent:#8dd8e4}
 <div class="bio">
 <p>Cécilia combined complementary methods to investigate how the nervous system adapts during motor imagery practice. Her work explored how these adaptations could inform the use of mental practice in motor learning and functional recovery.</p>
 <dl>
-<dt>Supervision</dt><dd>Florent Lebon (sole supervisor).</dd>
+<dt>Supervision</dt><dd>Florent Lebon</dd>
 <dt>Funding</dt><dd>An I-SITE Junior Fellowship awarded to Florent Lebon by Université Bourgogne Franche-Comté funded the position for two years, with a nine-month extension.</dd>
 </dl>
 </div>
